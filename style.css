@@ -41,7 +41,7 @@ a.piece:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
 
 /* x / y = centre of piece, w = length of strip, rot = angle */
 .logo      { --x: 31%; --y: 18%; --w: 61%; --rot: 45deg; }
-.hours     { --x: 15%; --y: 56%; --w: 33%; --rot: -45deg; }
+.hours { --x: 15%; --y: 56%; --w: 30%; --rot: -45deg; width: 30%; }
 .address   { --x: 50%; --y: 44%; --w: 89%; --rot: -45deg; }
 .email     { --x: 68%; --y: 78%; --w: 81%; --rot: 45deg; }
 .instagram { --x: 59%; --y: 83%; --w: 46%; --rot: 45deg; }
